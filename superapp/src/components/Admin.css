@@ -1,0 +1,38 @@
+.admin { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; background: #0f1216; color: #e9edf1; }
+.admin-side { background: #121720; border-right: 1px solid #1d2730; padding: 16px; }
+.admin-brand { font-weight: 800; font-size: 18px; margin-bottom: 16px; cursor: pointer; }
+.admin-tabs { display: flex; flex-direction: column; gap: 8px; }
+.admin-tabs button { text-align: left; padding: 10px 12px; border: none; border-radius: 8px; background: transparent; color: #b7c0c8; font-weight: 600; cursor: pointer; }
+.admin-tabs button.active { background: #1a2330; color: #e9edf1; }
+
+.admin-main { padding: 20px; }
+.admin-empty { padding: 12px; border: 1px dashed #293343; border-radius: 8px; color: #9fb0c1; background: #11161e; }
+.admin-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.admin-card { background: #11161e; border: 1px solid #1d2730; border-radius: 10px; padding: 12px; }
+.admin-row { display: flex; justify-content: space-between; align-items: center; }
+.admin-title { font-weight: 700; }
+.admin-sub { color: #8fa0b1; }
+.admin-text { margin-top: 6px; }
+.admin-media { width: 100%; border-radius: 8px; margin-top: 8px; }
+.admin-replies { margin-top: 10px; border-left: 2px solid #1d2730; padding-left: 10px; display: flex; gap: 8px; flex-direction: column; }
+.admin-reply-name { font-weight: 700; }
+.admin-reply-text { color: #cbd5df; }
+.admin-actions { display: flex; gap: 8px; }
+.admin-btn { background: #d9534f; border: none; color: #fff; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.admin-btn:hover { opacity: 0.9; }
+.admin-video-wrap { margin-top: 8px; }
+.admin-video { width: 100%; border-radius: 12px; background: #000; }
+.admin-note { color: #8fa0b1; }
+
+.admin-store .admin-split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.admin-table { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.admin-table li { display: grid; grid-template-columns: 60px 1fr auto; align-items: center; gap: 10px; background: #11161e; border: 1px solid #1d2730; border-radius: 8px; padding: 8px; }
+.admin-table li img { width: 60px; height: 60px; object-fit: cover; border-radius: 6px; }
+.row-title { font-weight: 700; }
+.row-sub { color: #8fa0b1; }
+
+@media (max-width: 720px) {
+  .admin { grid-template-columns: 1fr; }
+  .admin-side { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; }
+  .admin-tabs { flex-direction: row; }
+}

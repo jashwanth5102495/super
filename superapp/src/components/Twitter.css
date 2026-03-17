@@ -1,0 +1,235 @@
+/* Container adjustments for mobile to avoid zoom and center content */
+.tw {
+  width: 100vw;
+  max-width: 420px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #0f1419; /* dark theme */
+  color: #e6e9ec;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.tw-head {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: rgba(15, 20, 25, 0.85);
+  backdrop-filter: blur(8px);
+}
+.tw-back, .tw-refresh {
+  background: transparent;
+  border: none;
+  color: #e6e9ec;
+  font-size: 18px;
+}
+
+/* Segmented control */
+.tw-seg {
+  display: flex;
+  gap: 8px;
+  background: #151a21;
+  padding: 4px;
+  border-radius: 999px;
+}
+.tw-seg button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: transparent;
+  color: #bfc6cc;
+  font-weight: 600;
+}
+.tw-seg button.active,
+.tw-seg .tw-post-tab {
+  background: #1d2730;
+  color: #e6e9ec;
+}
+.tw-seg .tw-post-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Main feed area with safe space for floating nav */
+.tw-main {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 16px; /* nav removed; normal spacing */
+}
+
+.tw-feed {
+  padding: 8px 10px;
+}
+.tw-card {
+  background: #121820;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.tw-row {
+  display: flex;
+  gap: 10px;
+}
+.tw-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+.tw-meta {
+  flex: 1;
+}
+.tw-name {
+  font-weight: 700;
+}
+.tw-handle, .tw-time {
+  color: #8b97a1;
+  font-weight: 500;
+}
+.tw-text {
+  margin: 6px 0;
+}
+.tw-media {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 6px;
+}
+.tw-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.tw-actions button {
+  background: transparent;
+  border: none;
+  color: #bfc6cc;
+}
+
+/* Replies thread */
+.tw-replies {
+  margin-top: 10px;
+  border-left: 2px solid #1d2730;
+  padding-left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.tw-reply {
+  display: flex;
+  gap: 8px;
+}
+.tw-avatar.small {
+  width: 28px;
+  height: 28px;
+}
+.tw-reply-box {
+  margin-top: 10px;
+  background: #121820;
+  border: 1px solid #1d2730;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Upload area in compose modal */
+.tw-upload {
+  margin-top: 10px;
+}
+.tw-upload input[type="file"] {
+  width: 100%;
+}
+.tw-upload-preview {
+  margin-top: 10px;
+  border: 1px solid #1d2730;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.tw-upload-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Floating bottom navigation bar */
+.tw-nav {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 14px;
+  z-index: 30;
+  display: flex;
+  gap: 18px;
+  padding: 10px 18px;
+  border-radius: 22px;
+  background: rgba(20, 26, 32, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  width: min(92vw, 420px);
+  justify-content: space-around;
+}
+.tw-nav button {
+  background: transparent;
+  border: none;
+  color: #bfc6cc;
+  font-weight: 600;
+}
+.tw-nav button.active {
+  color: #e6e9ec;
+}
+
+/* Compose modal */
+.tw-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+.tw-dialog {
+  width: 92vw;
+  max-width: 420px;
+  background: #0f1419;
+  border-radius: 14px;
+  padding: 16px;
+}
+.tw-label {
+  font-size: 14px;
+  color: #bfc6cc;
+  margin-top: 10px;
+}
+.tw-input, .tw-textarea {
+  width: 100%;
+  background: #121820;
+  color: #e6e9ec;
+  border: 1px solid #1d2730;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 6px;
+}
+.tw-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+.tw-cancel {
+  background: transparent;
+  border: 1px solid #1d2730;
+  color: #bfc6cc;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+.tw-post {
+  background: #1d9bf0;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+}
